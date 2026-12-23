@@ -2,7 +2,7 @@
 
 <img src="assets/KwaiMuse.png" alt="KwaiMuse" width="100%">
 
-### E-commerce Video Generation from Product Images and Keyframes
+### <img src="assets/KwaiMuse-logo.png" alt="KwaiMuse" width="320">
 
 **KwaiMuse Team · Kuaishou**
 
